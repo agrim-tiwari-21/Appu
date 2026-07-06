@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Letter To My Appu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Caveat:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff9a9e,#fad0c4);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+overflow-x:hidden;
+position:relative;
+}
+
+.letter{
+width:min(95%,900px);
+background:rgba(255,255,255,.95);
+color:#444;
+padding:40px;
+border-radius:30px;
+box-shadow:0 20px 50px rgba(0,0,0,.2);
+position:relative;
+z-index:2;
+}
+
+.progress{
+text-align:center;
+color:#ff4f81;
+font-weight:600;
+margin-bottom:20px;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+text-align:center;
+font-size:clamp(3rem,7vw,5rem);
+color:#ff4f81;
+margin-bottom:30px;
+}
+
+.content{
+font-family:'Caveat',cursive;
+font-size:clamp(1.5rem,3vw,2rem);
+line-height:1.8;
+min-height:420px;
+white-space:pre-wrap;
+}
+
+.signature{
+margin-top:30px;
+text-align:right;
+font-family:'Dancing Script',cursive;
+font-size:2rem;
+color:#ff4f81;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+transition:.3s;
+}
+
+.prev{
+background:#ddd;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.heart{
+position:fixed;
+font-size:22px;
+pointer-events:none;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@media(max-width:768px){
+
+.letter{
+padding:25px;
+}
+
+button{
+width:100%;
+max-width:300px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="letter">
+
+<div class="progress">
+❤️ Page 13 of 18 ❤️
+</div>
+
+<h1>A Letter To My Appu 💌</h1>
+
+<div class="content" id="letterText"></div>
+
+<div class="signature">
+Forever Yours,<br>
+Ayuu ❤️
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page12.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page14.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+const letter = `My Dearest Appu,
+
+If someone asked me what the best thing that happened to me in 2026 was,
+my answer would be simple...
+
+Meeting you.
+
+Since the day you came into my life,
+you have filled it with happiness, comfort, excitement, and countless smiles.
+
+You have become the person I think about when something good happens.
+The person I want to tell everything to.
+The person who can make my entire day better with a single message.
+
+Your smile makes me happy.
+Your eyes amaze me.
+Your laugh is one of my favorite sounds.
+And your presence makes everything feel right.
+
+Sometimes I wonder how one person can mean so much to another person.
+
+Then I think of you...
+
+and I realize that's exactly what love feels like.
+
+Thank you for being part of my life.
+Thank you for every memory.
+Thank you for being you.
+
+And no matter where life takes us,
+a part of my heart will always belong to you. ❤️`;
+
+const target = document.getElementById("letterText");
+
+let i = 0;
+
+function typeLetter(){
+
+if(i < letter.length){
+
+target.innerHTML += letter.charAt(i);
+
+i++;
+
+setTimeout(typeLetter,20);
+
+}
+
+}
+
+typeLetter();
+
+for(let i=0;i<35;i++){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*20)+"px";
+
+heart.style.animationDuration=(5+Math.random()*8)+"s";
+
+heart.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>

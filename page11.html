@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>More Beautiful Memories ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fecfef,#fad0c4);
+min-height:100vh;
+overflow-x:hidden;
+color:white;
+}
+
+.container{
+width:min(95%,1300px);
+margin:auto;
+padding:40px 20px;
+}
+
+.progress{
+text-align:center;
+margin-bottom:15px;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3rem,7vw,5rem);
+text-align:center;
+margin-bottom:15px;
+}
+
+.subtitle{
+text-align:center;
+line-height:1.8;
+margin-bottom:50px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:35px;
+}
+
+.polaroid{
+background:white;
+padding:12px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+transition:.4s;
+cursor:pointer;
+}
+
+.polaroid:hover{
+transform:translateY(-10px) scale(1.03) rotate(0deg);
+}
+
+.polaroid img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:5px;
+}
+
+.caption{
+color:#444;
+text-align:center;
+margin-top:12px;
+font-weight:500;
+}
+
+.r1{ transform:rotate(-4deg); }
+.r2{ transform:rotate(4deg); }
+.r3{ transform:rotate(-2deg); }
+.r4{ transform:rotate(3deg); }
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.lightbox{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.9);
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:999;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:90%;
+border-radius:15px;
+}
+
+@media(max-width:768px){
+
+button{
+width:100%;
+max-width:300px;
+}
+
+.gallery{
+gap:25px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="progress">
+❤️ Page 11 of 18 ❤️
+</div>
+
+<h1>More Beautiful Memories 📷</h1>
+
+<div class="subtitle">
+Every photo holds a moment.<br>
+Every moment reminds me how lucky I am to have you, Appu ❤️
+</div>
+
+<div class="gallery">
+
+<div class="polaroid r1"><img src="photos/11.jpg" onclick="openImg(this.src)"><div class="caption">A smile worth a thousand memories ❤️</div></div>
+
+<div class="polaroid r2"><img src="photos/12.jpg" onclick="openImg(this.src)"><div class="caption">Still my favorite person ❤️</div></div>
+
+<div class="polaroid r3"><img src="photos/13.jpg" onclick="openImg(this.src)"><div class="caption">Beautiful in every moment ❤️</div></div>
+
+<div class="polaroid r4"><img src="photos/14.jpg" onclick="openImg(this.src)"><div class="caption">My daily happiness ❤️</div></div>
+
+<div class="polaroid r1"><img src="photos/15.jpg" onclick="openImg(this.src)"><div class="caption">A picture I'll never get tired of ❤️</div></div>
+
+<div class="polaroid r2"><img src="photos/16.jpg" onclick="openImg(this.src)"><div class="caption">Forever adorable ❤️</div></div>
+
+<div class="polaroid r3"><img src="photos/17.jpg" onclick="openImg(this.src)"><div class="caption">My favorite view ❤️</div></div>
+
+<div class="polaroid r4"><img src="photos/18.jpg" onclick="openImg(this.src)"><div class="caption">A memory close to my heart ❤️</div></div>
+
+<div class="polaroid r1"><img src="photos/19.jpg" onclick="openImg(this.src)"><div class="caption">One more reason I smile ❤️</div></div>
+
+<div class="polaroid r2"><img src="photos/20.jpg" onclick="openImg(this.src)"><div class="caption">Simply unforgettable ❤️</div></div>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page10.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page12.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeImg()">
+<img id="preview">
+</div>
+
+<script>
+
+function openImg(src){
+document.getElementById("lightbox").style.display="flex";
+document.getElementById("preview").src=src;
+}
+
+function closeImg(){
+document.getElementById("lightbox").style.display="none";
+}
+
+</script>
+
+</body>
+</html>

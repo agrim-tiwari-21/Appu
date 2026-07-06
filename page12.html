@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Last Gallery ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffc3d9);
+color:white;
+overflow-x:hidden;
+position:relative;
+}
+
+.container{
+width:min(95%,1400px);
+margin:auto;
+padding:40px 20px;
+}
+
+.progress{
+text-align:center;
+margin-bottom:15px;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3rem,7vw,5.5rem);
+text-align:center;
+margin-bottom:15px;
+}
+
+.subtitle{
+text-align:center;
+line-height:1.8;
+max-width:800px;
+margin:auto auto 50px;
+}
+
+.gallery{
+column-count:3;
+column-gap:20px;
+}
+
+.item{
+break-inside:avoid;
+margin-bottom:20px;
+position:relative;
+overflow:hidden;
+border-radius:25px;
+cursor:pointer;
+}
+
+.item img{
+width:100%;
+display:block;
+border-radius:25px;
+transition:.5s;
+}
+
+.item:hover img{
+transform:scale(1.05);
+}
+
+.caption{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:15px;
+background:linear-gradient(transparent,rgba(0,0,0,.7));
+font-size:.95rem;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.lightbox{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.92);
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:999;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:90%;
+border-radius:20px;
+}
+
+.heart{
+position:fixed;
+font-size:20px;
+pointer-events:none;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@media(max-width:900px){
+
+.gallery{
+column-count:2;
+}
+
+}
+
+@media(max-width:600px){
+
+.gallery{
+column-count:1;
+}
+
+button{
+width:100%;
+max-width:300px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="progress">
+❤️ Page 12 of 18 ❤️
+</div>
+
+<h1>The Last Gallery ❤️</h1>
+
+<div class="subtitle">
+The photos may end here...
+but my favorite memories with you never will. ❤️
+</div>
+
+<div class="gallery">
+
+<div class="item">
+<img src="photos/21.jpg" onclick="openImg(this.src)">
+<div class="caption">My forever favorite ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/22.jpg" onclick="openImg(this.src)">
+<div class="caption">One smile, endless happiness ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/23.jpg" onclick="openImg(this.src)">
+<div class="caption">A memory I'll always keep ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/24.jpg" onclick="openImg(this.src)">
+<div class="caption">Beautiful as always ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/25.jpg" onclick="openImg(this.src)">
+<div class="caption">The reason I smile ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/26.jpg" onclick="openImg(this.src)">
+<div class="caption">Pure magic ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/27.jpg" onclick="openImg(this.src)">
+<div class="caption">Forever unforgettable ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/28.jpg" onclick="openImg(this.src)">
+<div class="caption">My happy place ❤️</div>
+</div>
+
+<div class="item">
+<img src="photos/29.jpg" onclick="openImg(this.src)">
+<div class="caption">The most beautiful chapter ❤️</div>
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page11.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page13.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeImg()">
+<img id="preview">
+</div>
+
+<script>
+
+function openImg(src){
+document.getElementById("lightbox").style.display="flex";
+document.getElementById("preview").src=src;
+}
+
+function closeImg(){
+document.getElementById("lightbox").style.display="none";
+}
+
+for(let i=0;i<40;i++){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*20)+"px";
+
+heart.style.animationDuration=(5+Math.random()*8)+"s";
+
+heart.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>

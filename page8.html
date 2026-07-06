@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Your Beautiful Face 🌹</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff5f6d,#ffc371,#ff9a9e);
+overflow-x:hidden;
+color:white;
+position:relative;
+}
+
+.container{
+width:min(95%,1200px);
+margin:auto;
+padding:40px 20px;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+width:100%;
+padding:40px;
+border-radius:35px;
+backdrop-filter:blur(20px);
+background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.25);
+box-shadow:0 20px 50px rgba(0,0,0,.18);
+animation:fadeUp 1s ease;
+}
+
+.progress{
+text-align:center;
+margin-bottom:20px;
+opacity:.9;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3.2rem,7vw,5.5rem);
+text-align:center;
+margin-bottom:25px;
+}
+
+.content{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.photo{
+width:100%;
+max-width:450px;
+display:block;
+margin:auto;
+border-radius:30px;
+box-shadow:0 0 45px rgba(255,255,255,.45);
+transition:.5s;
+}
+
+.photo:hover{
+transform:scale(1.03);
+}
+
+.text{
+font-size:1.08rem;
+line-height:2;
+}
+
+.quote{
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.highlight{
+font-size:1.2rem;
+font-weight:600;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.rose{
+position:fixed;
+font-size:22px;
+pointer-events:none;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:900px){
+
+.content{
+grid-template-columns:1fr;
+}
+
+.text{
+text-align:center;
+}
+
+.card{
+padding:25px;
+}
+
+button{
+width:100%;
+max-width:300px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="progress">
+❤️ Page 8 of 18 ❤️
+</div>
+
+<h1>Your Beautiful Face 🌹</h1>
+
+<div class="content">
+
+<div>
+<img src="photos/7.jpg" class="photo">
+</div>
+
+<div class="text">
+
+<div class="quote">
+"Every time I look at you, I find a new reason to fall in love."
+</div>
+
+<p>
+Appu, there are millions of faces in this world...
+yet somehow yours became my favorite.
+</p>
+
+<br>
+
+<p>
+Not because it is perfect.
+Not because it follows any definition of beauty.
+But because it is <span class="highlight">you</span>.
+</p>
+
+<br>
+
+<p>
+Your face is attached to every memory that makes me smile.
+Every conversation that made me happy.
+Every moment that made my heart race.
+</p>
+
+<br>
+
+<p>
+Sometimes I stare at your photos longer than I should,
+simply because seeing you makes me feel at peace.
+</p>
+
+<br>
+
+<p>
+Your eyes, your smile, your expressions, your little reactions...
+together they create the most beautiful sight I've ever known.
+</p>
+
+<br>
+
+<p class="highlight">
+And if someone asked me what beauty looks like,
+I'd probably just show them a picture of you. ❤️
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page7.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page9.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+const rose=document.createElement("div");
+
+rose.className="rose";
+
+rose.innerHTML="🌹";
+
+rose.style.left=Math.random()*100+"vw";
+
+rose.style.fontSize=(15+Math.random()*20)+"px";
+
+rose.style.animationDuration=(6+Math.random()*8)+"s";
+
+rose.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(rose);
+
+}
+
+</script>
+
+</body>
+</html>

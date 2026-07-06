@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Your Beautiful Smile 😊</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff9966,#ff5e62,#ffb347);
+overflow-x:hidden;
+color:white;
+position:relative;
+}
+
+.container{
+width:min(95%,1100px);
+margin:auto;
+padding:40px 20px;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+width:100%;
+padding:40px;
+border-radius:30px;
+backdrop-filter:blur(18px);
+background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.25);
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+animation:fadeUp 1s ease;
+}
+
+.progress{
+text-align:center;
+margin-bottom:20px;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3rem,7vw,5rem);
+text-align:center;
+margin-bottom:30px;
+}
+
+.content{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.photo{
+width:100%;
+max-width:420px;
+display:block;
+margin:auto;
+border-radius:25px;
+box-shadow:0 0 40px rgba(255,255,255,.45);
+}
+
+.text{
+font-size:1.08rem;
+line-height:2;
+}
+
+.quote{
+font-size:1.25rem;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+font-size:1rem;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.sun{
+position:fixed;
+font-size:22px;
+pointer-events:none;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:850px){
+
+.content{
+grid-template-columns:1fr;
+}
+
+.text{
+text-align:center;
+}
+
+.card{
+padding:25px;
+}
+
+button{
+width:100%;
+max-width:300px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="progress">
+❤️ Page 5 of 18 ❤️
+</div>
+
+<h1>Your Beautiful Smile 😊</h1>
+
+<div class="content">
+
+<div>
+<img src="photos/4.jpg" class="photo">
+</div>
+
+<div class="text">
+
+<div class="quote">
+"Your smile is my favorite kind of sunshine."
+</div>
+
+<p>
+Appu, there is something magical about your smile.
+</p>
+
+<br>
+
+<p>
+No matter how stressful the day is,
+one smile from you can instantly make everything better.
+</p>
+
+<br>
+
+<p>
+Your smile carries a warmth that makes me feel safe,
+happy, and incredibly lucky to have you in my life.
+</p>
+
+<br>
+
+<p>
+Sometimes I catch myself smiling for no reason...
+and then I realize I'm thinking about you.
+</p>
+
+<br>
+
+<p>
+Your smile is not just beautiful,
+it's one of my favorite memories, every single day.
+</p>
+
+<br>
+
+<p>
+If happiness had a face,
+it would probably look a lot like you smiling. ❤️
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page4.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page6.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<35;i++){
+
+const icon=document.createElement("div");
+
+icon.className="sun";
+
+icon.innerHTML="😊";
+
+icon.style.left=Math.random()*100+"vw";
+
+icon.style.fontSize=(15+Math.random()*20)+"px";
+
+icon.style.animationDuration=(5+Math.random()*8)+"s";
+
+icon.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(icon);
+
+}
+
+</script>
+
+</body>
+</html>

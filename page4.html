@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Your Beautiful Eyes ✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#7b6cff,#b18fff,#ffd6ff);
+overflow-x:hidden;
+color:white;
+position:relative;
+}
+
+.container{
+width:min(95%,1100px);
+margin:auto;
+padding:40px 20px;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+width:100%;
+padding:40px;
+border-radius:30px;
+backdrop-filter:blur(18px);
+background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.25);
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+animation:fadeUp 1s ease;
+}
+
+.progress{
+text-align:center;
+margin-bottom:20px;
+opacity:.9;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3rem,7vw,5rem);
+text-align:center;
+margin-bottom:30px;
+}
+
+.content{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.photo{
+width:100%;
+max-width:420px;
+display:block;
+margin:auto;
+border-radius:25px;
+box-shadow:0 0 40px rgba(255,255,255,.5);
+}
+
+.text{
+font-size:1.08rem;
+line-height:2;
+}
+
+.quote{
+font-size:1.25rem;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+font-size:1rem;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.sparkle{
+position:fixed;
+font-size:20px;
+pointer-events:none;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:850px){
+
+.content{
+grid-template-columns:1fr;
+}
+
+.text{
+text-align:center;
+}
+
+.card{
+padding:25px;
+}
+
+button{
+width:100%;
+max-width:300px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="progress">
+❤️ Page 4 of 18 ❤️
+</div>
+
+<h1>Your Beautiful Eyes ✨</h1>
+
+<div class="content">
+
+<div>
+<img src="photos/3.png" class="photo">
+</div>
+
+<div class="text">
+
+<div class="quote">
+"Your eyes are my favorite place to get lost."
+</div>
+
+<p>
+Appu, if there is one thing I can never stop admiring, it's your eyes.
+</p>
+
+<br>
+
+<p>
+They hold a kind of magic that no words can fully describe.
+Every time I look into them, the rest of the world becomes a little quieter.
+</p>
+
+<br>
+
+<p>
+Sometimes they sparkle with happiness.
+Sometimes they tell stories without saying a single word.
+And somehow, they always manage to steal my attention.
+</p>
+
+<br>
+
+<p>
+The stars may shine in the night sky,
+but your eyes shine in my heart every single day.
+</p>
+
+<br>
+
+<p>
+I could spend hours looking into them and still never get tired.
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page3.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page5.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<35;i++){
+
+const sparkle=document.createElement("div");
+
+sparkle.className="sparkle";
+
+sparkle.innerHTML="✨";
+
+sparkle.style.left=Math.random()*100+"vw";
+
+sparkle.style.fontSize=(15+Math.random()*20)+"px";
+
+sparkle.style.animationDuration=(5+Math.random()*8)+"s";
+
+sparkle.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(sparkle);
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>One Last Thing ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff416c,#ff4b2b,#ff758c);
+min-height:100vh;
+overflow-x:hidden;
+overflow-y:auto;
+display:flex;
+justify-content:center;
+align-items:flex-start;
+padding:20px;
+color:white;
+}
+
+.card{
+width:min(100%,900px);
+padding:40px;
+border-radius:35px;
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.2);
+box-shadow:0 20px 50px rgba(0,0,0,.2);
+text-align:center;
+animation:fadeUp 1s ease;
+margin:30px 0;
+position:relative;
+z-index:2;
+}
+
+.progress{
+margin-bottom:15px;
+font-size:1rem;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3rem,8vw,5.5rem);
+margin-bottom:20px;
+}
+
+.subtitle{
+font-size:1.1rem;
+opacity:.95;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.countdown{
+font-size:clamp(4rem,12vw,8rem);
+font-weight:700;
+margin:30px 0;
+animation:pulse 1s infinite;
+}
+
+.message{
+font-size:1.15rem;
+line-height:2;
+max-width:700px;
+margin:auto;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.btn{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff2d75;
+color:white;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.heart{
+position:fixed;
+pointer-events:none;
+animation:float linear infinite;
+z-index:1;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes pulse{
+0%,100%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.15);
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.card{
+padding:25px 18px;
+}
+
+h1{
+font-size:3rem;
+}
+
+.subtitle{
+font-size:1rem;
+line-height:1.7;
+}
+
+.message{
+font-size:1rem;
+line-height:1.8;
+}
+
+.countdown{
+font-size:4rem;
+}
+
+.buttons{
+flex-direction:column;
+align-items:center;
+position:sticky;
+bottom:10px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:10px;
+border-radius:20px;
+}
+
+.btn{
+width:100%;
+max-width:320px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="progress">
+❤️ Page 17 of 18 ❤️
+</div>
+
+<h1>One Last Thing...</h1>
+
+<p class="subtitle">
+Before this little journey comes to an end,
+there's something I want you to remember forever ❤️
+</p>
+
+<div class="countdown" id="countdown">
+3
+</div>
+
+<p style="margin-top:10px;font-size:1.05rem;opacity:.9;">
+Get ready for the final surprise ❤️
+</p>
+
+<div class="message">
+
+<p>
+No matter how many photos we take...
+</p>
+
+<p>
+No matter how many memories we make...
+</p>
+
+<p>
+No matter how much time passes...
+</p>
+
+<p>
+There will always be one thing that never changes.
+</p>
+
+<p style="margin-top:20px;font-weight:600;">
+My love for you. ❤️
+</p>
+
+</div>
+
+<div class="buttons">
+
+<button
+class="btn prev"
+onclick="location.href='page16.html'">
+⬅ Previous
+</button>
+
+<button
+class="btn next"
+id="finalBtn"
+style="display:none;"
+onclick="location.href='page18.html'">
+Final Surprise 🌹
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+/* Countdown */
+
+let count = 3;
+
+const counter = document.getElementById("countdown");
+
+const countdownInterval = setInterval(() => {
+
+count--;
+
+if(count > 0){
+
+counter.innerHTML = count;
+
+}
+else if(count === 0){
+
+counter.innerHTML = "❤️";
+
+}
+else{
+
+clearInterval(countdownInterval);
+
+setTimeout(() => {
+
+counter.innerHTML = "I Love You Appu ❤️";
+counter.style.fontSize = "clamp(2rem,6vw,4rem)";
+counter.style.animation = "none";
+
+},1000);
+
+}
+
+},1000);
+
+/* Reveal Final Button */
+
+setTimeout(() => {
+
+const btn = document.getElementById("finalBtn");
+
+btn.style.display = "block";
+
+btn.scrollIntoView({
+behavior:"smooth",
+block:"center"
+});
+
+},5000);
+
+/* Floating Hearts */
+
+for(let i=0;i<60;i++){
+
+const heart = document.createElement("div");
+
+heart.className = "heart";
+
+heart.innerHTML =
+["❤️","💕","💖","💘"][Math.floor(Math.random()*4)];
+
+heart.style.left = Math.random()*100 + "vw";
+
+heart.style.fontSize =
+(15 + Math.random()*25) + "px";
+
+heart.style.animationDuration =
+(5 + Math.random()*10) + "s";
+
+heart.style.animationDelay =
+Math.random()*5 + "s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>

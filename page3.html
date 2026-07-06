@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Day I Proposed ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff5f8f,#ff8fb1,#ffd1dc);
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+.container{
+    width:min(95%,1100px);
+    margin:auto;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.card{
+    width:100%;
+    backdrop-filter:blur(18px);
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:30px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    animation:fadeUp 1s ease;
+}
+
+.progress{
+    text-align:center;
+    margin-bottom:20px;
+    opacity:.9;
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    text-align:center;
+    font-size:clamp(3rem,7vw,5rem);
+    margin-bottom:10px;
+}
+
+.date{
+    text-align:center;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.photo{
+    width:100%;
+    max-width:420px;
+    display:block;
+    margin:auto;
+    border-radius:25px;
+    box-shadow:0 0 35px rgba(255,255,255,.45);
+}
+
+.text{
+    line-height:2;
+    font-size:1.08rem;
+}
+
+.highlight{
+    font-size:1.25rem;
+    font-weight:600;
+}
+
+.heartbeat{
+    font-size:3rem;
+    text-align:center;
+    margin-top:20px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.25);
+    }
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:999px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    transition:.3s;
+}
+
+.prev{
+    background:white;
+    color:#333;
+}
+
+.next{
+    background:#ff4f81;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+    pointer-events:none;
+    animation:float linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:850px){
+
+    .content{
+        grid-template-columns:1fr;
+    }
+
+    .text{
+        text-align:center;
+    }
+
+    .card{
+        padding:25px;
+    }
+
+    button{
+        width:100%;
+        max-width:300px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="progress">
+❤️ Page 3 of 18 ❤️
+</div>
+
+<h1>The Day I Proposed ❤️</h1>
+
+<div class="date">
+📅 10 April 2026
+</div>
+
+<div class="content">
+
+<div>
+<img src="photos/2.jpg" class="photo">
+<div class="heartbeat">❤️</div>
+</div>
+
+<div class="text">
+
+<p class="highlight">
+10 April 2026...
+</p>
+
+<br>
+
+<p>
+There are some moments in life that stay with you forever.
+This was one of them.
+</p>
+
+<br>
+
+<p>
+My heart was racing.
+My thoughts were everywhere.
+I had imagined this moment so many times,
+yet when it finally arrived, nothing felt rehearsed.
+</p>
+
+<br>
+
+<p>
+All I knew was that I couldn't keep my feelings hidden anymore.
+You had become too important to me.
+</p>
+
+<br>
+
+<p>
+So on that day, I gathered all my courage and told you what my heart had been saying for so long...
+</p>
+
+<br>
+
+<p class="highlight">
+I Love You, Appu ❤️
+</p>
+
+<br>
+
+<p>
+And from that moment onward, my life became even more beautiful because it had you in it.
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page2.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page4.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(15+Math.random()*22)+"px";
+
+    heart.style.animationDuration=(6+Math.random()*8)+"s";
+
+    heart.style.animationDelay=Math.random()*5+"s";
+
+    document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>

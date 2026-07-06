@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Favorite Memories ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffc3d9);
+min-height:100vh;
+overflow-x:hidden;
+color:white;
+}
+
+.container{
+width:min(95%,1300px);
+margin:auto;
+padding:40px 20px;
+}
+
+.progress{
+text-align:center;
+margin-bottom:15px;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3rem,7vw,5rem);
+text-align:center;
+margin-bottom:15px;
+}
+
+.subtitle{
+text-align:center;
+font-size:1.1rem;
+margin-bottom:40px;
+line-height:1.8;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(15px);
+border-radius:25px;
+padding:15px;
+border:1px solid rgba(255,255,255,.2);
+transition:.4s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.caption{
+margin-top:12px;
+text-align:center;
+font-size:.95rem;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.lightbox{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.85);
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:999;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:90%;
+border-radius:20px;
+}
+
+@media(max-width:768px){
+
+.card img{
+height:280px;
+}
+
+button{
+width:100%;
+max-width:300px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="progress">
+❤️ Page 10 of 18 ❤️
+</div>
+
+<h1>Our Favorite Memories 📸</h1>
+
+<div class="subtitle">
+Every picture tells a story.<br>
+And every story somehow leads me back to you, Appu ❤️
+</div>
+
+<div class="gallery">
+
+<div class="card">
+<img src="photos/1.jpg" onclick="openImg(this.src)">
+<div class="caption">The beginning of my favorite story ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/2.jpg" onclick="openImg(this.src)">
+<div class="caption">A memory I never want to forget ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/3.jpg" onclick="openImg(this.src)">
+<div class="caption">One smile, countless heartbeats ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/4.jpg" onclick="openImg(this.src)">
+<div class="caption">My happy place ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/5.jpg" onclick="openImg(this.src)">
+<div class="caption">Pure beauty ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/6.jpg" onclick="openImg(this.src)">
+<div class="caption">The cutest person I know ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/7.jpg" onclick="openImg(this.src)">
+<div class="caption">Still stealing my heart ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/8.jpg" onclick="openImg(this.src)">
+<div class="caption">A moment worth keeping forever ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/9.jpg" onclick="openImg(this.src)">
+<div class="caption">One more reason to smile ❤️</div>
+</div>
+
+<div class="card">
+<img src="photos/10.jpg" onclick="openImg(this.src)">
+<div class="caption">Forever my favorite view ❤️</div>
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page9.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page11.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeImg()">
+<img id="preview">
+</div>
+
+<script>
+
+function openImg(src){
+
+document.getElementById("lightbox").style.display="flex";
+document.getElementById("preview").src=src;
+
+}
+
+function closeImg(){
+
+document.getElementById("lightbox").style.display="none";
+
+}
+
+</script>
+
+</body>
+</html>

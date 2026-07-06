@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Dreams With You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#667eea,#764ba2,#ff9a9e);
+overflow-x:hidden;
+color:white;
+position:relative;
+}
+
+.container{
+width:min(95%,1100px);
+margin:auto;
+padding:40px 20px;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+width:100%;
+padding:40px;
+border-radius:35px;
+backdrop-filter:blur(20px);
+background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.2);
+box-shadow:0 20px 50px rgba(0,0,0,.18);
+animation:fadeUp 1s ease;
+}
+
+.progress{
+text-align:center;
+margin-bottom:20px;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:clamp(3rem,7vw,5.5rem);
+text-align:center;
+margin-bottom:20px;
+}
+
+.subtitle{
+text-align:center;
+font-size:1.1rem;
+margin-bottom:35px;
+opacity:.95;
+}
+
+.dreams{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.dream{
+background:rgba(255,255,255,.12);
+padding:25px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,.15);
+transition:.3s;
+}
+
+.dream:hover{
+transform:translateY(-8px);
+}
+
+.dream h3{
+margin-bottom:10px;
+font-size:1.2rem;
+}
+
+.final-text{
+text-align:center;
+margin-top:35px;
+line-height:2;
+font-size:1.05rem;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+transition:.3s;
+}
+
+.prev{
+background:white;
+color:#333;
+}
+
+.next{
+background:#ff4f81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.star{
+position:fixed;
+font-size:20px;
+pointer-events:none;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.card{
+padding:25px;
+}
+
+button{
+width:100%;
+max-width:300px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="progress">
+❤️ Page 14 of 18 ❤️
+</div>
+
+<h1>My Dreams With You ✨</h1>
+
+<div class="subtitle">
+Not memories from the past... but dreams for the future ❤️
+</div>
+
+<div class="dreams">
+
+<div class="dream">
+<h3>🌍 Travel Together</h3>
+<p>Exploring new places, creating new memories, and taking way too many photos together.</p>
+</div>
+
+<div class="dream">
+<h3>🌅 Watch Sunsets</h3>
+<p>Sitting beside you, watching the sky change colors while talking about everything and nothing.</p>
+</div>
+
+<div class="dream">
+<h3>😂 Endless Laughs</h3>
+<p>Sharing stupid jokes, random conversations, and laughing until our stomachs hurt.</p>
+</div>
+
+<div class="dream">
+<h3>📸 More Memories</h3>
+<p>Filling our gallery with thousands of moments we'll never want to forget.</p>
+</div>
+
+<div class="dream">
+<h3>🎂 Celebrations</h3>
+<p>Birthdays, achievements, surprises, and all the little milestones that make life special.</p>
+</div>
+
+<div class="dream">
+<h3>❤️ Just Us</h3>
+<p>Spending time together and appreciating every moment we get with each other.</p>
+</div>
+
+</div>
+
+<div class="final-text">
+
+<p>
+Appu, I don't know exactly what the future looks like.
+</p>
+
+<p>
+But I do know this...
+</p>
+
+<p>
+Many of my favorite dreams somehow have you in them. ❤️
+</p>
+
+</div>
+
+<div class="buttons">
+
+<button class="prev"
+onclick="location.href='page13.html'">
+⬅ Previous
+</button>
+
+<button class="next"
+onclick="location.href='page15.html'">
+Next ❤️
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+const star=document.createElement("div");
+
+star.className="star";
+
+star.innerHTML="✨";
+
+star.style.left=Math.random()*100+"vw";
+
+star.style.fontSize=(15+Math.random()*20)+"px";
+
+star.style.animationDuration=(5+Math.random()*8)+"s";
+
+star.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(star);
+
+}
+
+</script>
+
+</body>
+</html>
